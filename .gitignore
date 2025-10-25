@@ -1,0 +1,48 @@
+# ───────────────
+# SO / Editor
+# ───────────────
+.DS_Store
+.vscode/
+.idea/
+
+# ───────────────
+# Python
+# ───────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ───────────────
+# Ultralytics / Runs
+# ───────────────
+runs/
+
+# ───────────────
+# Datos y salidas (no versionar videos ni resultados)
+# ───────────────
+data/videos/*
+!data/videos/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+# Ignorar medios pesados globalmente
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Modelos locales
+*.pt
+*.onnx
+
+# Logs / cachés
+*.log
+.cache/
